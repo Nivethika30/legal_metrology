@@ -1,0 +1,21 @@
+.result-card{
+
+    width:800px;
+
+    margin-top:50px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.result-card h3{
+
+    margin-top:0;
+
+}

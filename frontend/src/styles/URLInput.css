@@ -1,0 +1,47 @@
+.url-box{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.url-box input{
+
+    width:650px;
+
+    padding:15px;
+
+    font-size:17px;
+
+    border-radius:8px;
+
+    border:none;
+
+    outline:none;
+
+}
+
+.url-box button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:15px 30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.url-box button:hover{
+
+    background:#1d4ed8;
+
+}
