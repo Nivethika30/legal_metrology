@@ -2,20 +2,41 @@ class DocumentClassifier:
 
     def __init__(self):
 
-        # Documents we WANT
-        self.include_keywords = [
+        # Highest Priority
+        self.base_rule_keywords = [
 
-            "packaged commodities",
+            "legal metrology (packaged commodities) rules",
 
-            "legal metrology act",
+            "packaged commodities rules",
 
-            "packaged",
+            "lmpc rules",
 
-            "commodities",
+            "principal rules"
 
-            "corrigendum",
+        ]
+
+        # Second Priority
+        self.act_keywords = [
+
+            "legal metrology act"
+
+        ]
+
+        # Third Priority
+        self.amendment_keywords = [
+
+            "amendment",
 
             "notification",
+
+            "g.s.r",
+
+            "corrigendum"
+
+        ]
+
+        # Fourth Priority
+        self.guideline_keywords = [
 
             "guidelines",
 
@@ -31,7 +52,7 @@ class DocumentClassifier:
 
         ]
 
-        # Documents we DON'T WANT
+        # Ignore
         self.exclude_keywords = [
 
             "general rules",
@@ -85,14 +106,10 @@ class DocumentClassifier:
             "radar",
 
             "sphygmomanometer"
+
         ]
 
-    def is_relevant(self, pdf):
-
-        """
-        Check whether a PDF is relevant for
-        Legal Metrology Packaged Commodities.
-        """
+    def classify(self, pdf):
 
         text = (
             pdf["title"] +
@@ -100,18 +117,34 @@ class DocumentClassifier:
             pdf["url"]
         ).lower()
 
-        # Reject unwanted documents
+        # Ignore unwanted documents
         for keyword in self.exclude_keywords:
 
             if keyword in text:
+                return "IGNORE"
 
-                return False
-
-        # Accept wanted documents
-        for keyword in self.include_keywords:
+        # Highest Priority
+        for keyword in self.base_rule_keywords:
 
             if keyword in text:
+                return "BASE_RULE"
 
-                return True
+        # Second Priority
+        for keyword in self.act_keywords:
 
-        return False
+            if keyword in text:
+                return "ACT"
+
+        # Third Priority
+        for keyword in self.amendment_keywords:
+
+            if keyword in text:
+                return "AMENDMENT"
+
+        # Fourth Priority
+        for keyword in self.guideline_keywords:
+
+            if keyword in text:
+                return "GUIDELINE"
+
+        return "UNKNOWN"

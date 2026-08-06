@@ -1,0 +1,75 @@
+.stepper{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:30px auto;
+
+}
+
+.step{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    border-radius:8px;
+
+    background:#f8fafc;
+
+    transition:0.3s;
+
+}
+
+.step-number{
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    background:#cbd5e1;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+}
+
+.active{
+
+    background:#dbeafe;
+
+}
+
+.active .step-number{
+
+    background:#2563eb;
+
+}
+
+.completed{
+
+    background:#dcfce7;
+
+}
+
+.completed .step-number{
+
+    background:#16a34a;
+
+}

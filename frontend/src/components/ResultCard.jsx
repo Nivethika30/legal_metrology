@@ -7,19 +7,13 @@ function ResultCard({ result }) {
     return (
         <div className="result-card">
 
-            <h3>Database Response</h3>
+            <h2>Submission details</h2>
 
-            <p>
-                <strong>{result.message}</strong>
-            </p>
+            <p className="success-message">{result.message || "Your product URL was submitted successfully."}</p>
 
-            <p>
-                <strong>ID :</strong> {result.id}
-            </p>
+            {result.id && <p><strong>Reference ID</strong><span>{result.id}</span></p>}
 
-            <p>
-                <strong>URL :</strong> {result.url}
-            </p>
+            {result.url && <p><strong>Product URL</strong><a href={result.url} target="_blank" rel="noreferrer">{result.url}</a></p>}
 
         </div>
     );

@@ -35,7 +35,7 @@ class PDFParser:
         return text.strip()
 
     # ----------------------------------------------------
-    # Extract Text
+    # Extract Text from PDF
     # ----------------------------------------------------
 
     def extract_pdf_text(self, filepath):
@@ -60,7 +60,7 @@ class PDFParser:
 
         except Exception as e:
 
-            print(f"❌ Skipping {os.path.basename(filepath)}")
+            print(f"❌ Skipping Corrupted PDF : {os.path.basename(filepath)}")
             print(e)
 
             return None, None
@@ -76,29 +76,41 @@ class PDFParser:
         if not first_page:
             return "Unknown Document"
 
-        lines = first_page.split("\n")
+        ignore_words = [
+            "government of india",
+            "ministry",
+            "gazette",
+            "extraordinary",
+            "registered no",
+            "regd.",
+            "cg-dl",
+            "part ii",
+            "section 3"
+        ]
 
         title = []
 
-        for line in lines:
+        for line in first_page.split("\n"):
 
             line = line.strip()
 
-            if len(line) < 3:
+            if len(line) < 5:
                 continue
 
-            if "government of india" in line.lower():
-                continue
+            lower = line.lower()
 
-            if "ministry" in line.lower():
+            if any(word in lower for word in ignore_words):
                 continue
 
             title.append(line)
 
-            if len(title) == 3:
+            if len(title) == 2:
                 break
 
-        return " ".join(title)
+        if title:
+            return " ".join(title)
+
+        return "Unknown Document"
 
     # ----------------------------------------------------
     # Split Rules
@@ -116,7 +128,7 @@ class PDFParser:
 
             section = section.strip()
 
-            if len(section) < 20:
+            if len(section) < 30:
                 continue
 
             match = re.search(r"Rule\s+\d+", section)
@@ -126,7 +138,7 @@ class PDFParser:
             else:
                 number = "Unknown"
 
-            first_line = section.split("\n")[0]
+            first_line = section.split("\n")[0].strip()
 
             rules.append({
 
@@ -142,32 +154,22 @@ class PDFParser:
     # Save JSON
     # ----------------------------------------------------
 
-    def save_json(self, data, title):
+    def save_json(self, data, pdf_filename):
 
-        filename = re.sub(r'[<>:"/\\|?*]', "", title)
-
-        filename = "_".join(filename.split())
+        filename = os.path.splitext(pdf_filename)[0] + ".json"
 
         output = os.path.join(
-
             self.output_folder,
-
-            filename + ".json"
-
+            filename
         )
 
-        with open(output, "w", encoding="utf-8") as f:
+        with open(output, "w", encoding="utf-8") as file:
 
             json.dump(
-
                 data,
-
-                f,
-
+                file,
                 indent=4,
-
                 ensure_ascii=False
-
             )
 
         print(f"✅ Saved : {output}")
@@ -178,7 +180,9 @@ class PDFParser:
 
     def parse_pdf(self, filepath):
 
-        print(f"\n📄 Reading : {os.path.basename(filepath)}")
+        pdf_name = os.path.basename(filepath)
+
+        print(f"\n📄 Reading : {pdf_name}")
 
         text, first_page = self.extract_pdf_text(filepath)
 
@@ -197,7 +201,7 @@ class PDFParser:
 
             "document_type": document_type,
 
-            "source_file": os.path.basename(filepath),
+            "source_file": pdf_name,
 
             "total_rules": len(rules),
 
@@ -205,4 +209,4 @@ class PDFParser:
 
         }
 
-        self.save_json(document, title)
+        self.save_json(document, pdf_name)

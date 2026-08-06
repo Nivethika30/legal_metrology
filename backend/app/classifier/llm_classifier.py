@@ -6,12 +6,12 @@ from groq import Groq
 
 load_dotenv()
 
-client = Groq(
-    api_key=os.getenv("GROQ_API_KEY")
-)
-
-
 class LLMClassifier:
+
+    CATEGORIES = (
+        "Cosmetics / Personal Care", "Food", "Electrical Products", "Electronics", "Medical Devices",
+        "Household Cleaning Products", "Toys", "Footwear", "Unknown",
+    )
 
     @staticmethod
     def classify(product):
@@ -19,16 +19,22 @@ class LLMClassifier:
         prompt = f"""
 You are an expert in Indian E-commerce and Legal Metrology.
 
-Classify the following product.
+Classify the following product into exactly one of these categories:
+{", ".join(LLMClassifier.CATEGORIES)}.
+
+Prioritise the product title and brand. Use the description and OCR text only as
+supporting evidence because they may include unrelated marketplace content.
+Do not classify a household cleaner as Food merely because its description names
+food stains such as tea, oil, gravy, or coffee.
 
 Product Title:
-{product['title']}
+{product.get('title', '')}
 
 Brand:
-{product['brand']}
+{product.get('brand', '')}
 
 Description:
-{product['description']}
+{product.get('description', '')}
 
 Return ONLY valid JSON.
 
@@ -40,6 +46,11 @@ Return ONLY valid JSON.
 }}
 """
 
+        api_key = os.getenv("GROQ_API_KEY")
+        if not api_key:
+            raise RuntimeError("GROQ_API_KEY is not configured")
+
+        client = Groq(api_key=api_key)
         response = client.chat.completions.create(
             model="llama-3.3-70b-versatile",
             messages=[
@@ -58,7 +69,12 @@ Return ONLY valid JSON.
             answer = answer.replace("```json", "").replace("```", "").strip()
 
         try:
-            return json.loads(answer)
+            result = json.loads(answer)
+            category = str(result.get("category", "")).strip()
+            if category.lower() not in {item.lower() for item in LLMClassifier.CATEGORIES}:
+                raise ValueError("Groq returned a category outside the supported catalog")
+            result["category"] = next(item for item in LLMClassifier.CATEGORIES if item.lower() == category.lower())
+            return result
         except json.JSONDecodeError:
             return {
                 "category": "Unknown",

@@ -1,14 +1,13 @@
 {
   "sources": [
     {
-      "id": 1,
-       "name":"Department of Consumer Affairs",
-    "url":"https://consumeraffairs.gov.in/index.php/pages/legal-metrology-act",
-    "type":"government",
-    "enabled":true,
-    "priority":1
-
-    },
+  "id": 1,
+  "name": "Department of Consumer Affairs",
+  "url": "https://consumeraffairs.gov.in/pages/legal-metrology-act",
+  "type": "government",
+  "enabled": true,
+  "priority": 1
+},
     {
       "id": 2,
       "name": "Legal Metrology Division",

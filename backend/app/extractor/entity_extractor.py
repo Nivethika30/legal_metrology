@@ -13,7 +13,9 @@ class EntityExtractor:
 
             product.get("brand", ""),
 
-            product.get("description", "")
+            product.get("description", ""),
+
+            product.get("listing_text", "")
 
         ])
 
@@ -31,13 +33,27 @@ class EntityExtractor:
 
             "manufacturer": regex_result["manufacturer"],
 
+            "packer": regex_result["packer"],
+
+            "importer": regex_result["importer"],
+
             "net_quantity": regex_result["net_quantity"],
 
             "phone": regex_result["phone"],
 
             "email": regex_result["email"],
 
-            "mrp": regex_result["mrp"]
+            "mrp": regex_result["mrp"],
+
+            "country_of_origin": regex_result["country_of_origin"],
+
+            "manufacturing_date": regex_result["manufacturing_date"],
+
+            "best_before": regex_result["best_before"],
+
+            "dimensions": regex_result["dimensions"],
+
+            "generic_name": regex_result["generic_name"]
 
         }
 

@@ -1,0 +1,5 @@
+.navbar { width: 100%; min-height: 70px; display: flex; justify-content: space-between; align-items: center; padding: 14px clamp(20px, 5vw, 64px); background: #1e3a8a; color: #fff; box-shadow: 0 3px 12px rgba(15, 23, 42, .14); }
+.navbar-logo h2 { margin: 0; color: inherit; font-size: clamp(1rem, 2.5vw, 1.35rem); font-weight: 700; }
+.navbar-links { display: flex; gap: clamp(16px, 3vw, 32px); padding: 0; margin: 0; list-style: none; }
+.navbar-links a { color: #fff; text-decoration: none; font-size: .98rem; font-weight: 600; padding: 7px 0; border-bottom: 2px solid transparent; }
+.navbar-links a:hover, .navbar-links a.active { color: #dbeafe; border-bottom-color: currentColor; }

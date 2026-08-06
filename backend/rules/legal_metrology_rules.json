@@ -1,0 +1,1326 @@
+{
+  "document": "Legal Metrology (Packaged Commodities) Rules, 2011",
+  "note": "Starter rule database. Category-specific additions and exemptions must be populated from the official Rules and applicable amendments before production use.",
+  "categories": {
+    "food": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [
+        {
+          "field": "best_before_or_use_by",
+          "required": true,
+          "applicable_categories": ["food", "beverages", "cosmetics", "personal_care", "drugs", "pharmaceuticals", "perishable_goods"],
+          "rule": "Rule 6(1)(da)"
+        },
+        {
+          "field": "batch_or_lot",
+          "required": "as_applicable",
+          "rule": "Other applicable law"
+        }
+      ],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "beverages": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "cosmetics": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "personal_care": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "electronics": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [
+        {
+          "field": "qr_code_information",
+          "required": "where permitted",
+          "rule": "Applicable amendments"
+        }
+      ],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "electrical": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "toys": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "textiles": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "footwear": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "stationery": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "household": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "kitchenware": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "medical_devices": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "fertilizers": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "cement": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "paints": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "lubricants": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "packaged_water": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "snacks": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "spices": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    },
+    "home_appliances": {
+      "mandatory_checks": [
+        {
+          "field": "manufacturer_name",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "manufacturer_address",
+          "required": true,
+          "rule": "Rule 6(1)(a)"
+        },
+        {
+          "field": "product_name",
+          "required": true,
+          "rule": "Rule 6(1)(b)"
+        },
+        {
+          "field": "net_quantity",
+          "required": true,
+          "rule": "Rule 6(1)(c)"
+        },
+        {
+          "field": "manufacturing_or_packing_month_year",
+          "required": true,
+          "rule": "Rule 6(1)(d)"
+        },
+        {
+          "field": "mrp_inclusive_of_all_taxes",
+          "required": true,
+          "rule": "Rule 6(1)(e)"
+        },
+        {
+          "field": "consumer_care_name_address_phone_email",
+          "required": true,
+          "rule": "Rule 6(2)"
+        },
+        {
+          "field": "country_of_origin",
+          "required": "imported_only",
+          "rule": "Rule 6(1)(aa)"
+        }
+      ],
+      "category_specific_checks": [],
+      "exemptions": [],
+      "ecommerce_requirements": [
+        "Display mandatory declarations online where applicable."
+      ],
+      "applicable_rules": [
+        "Rule 3",
+        "Rule 4",
+        "Rule 5",
+        "Rule 6",
+        "Rule 7",
+        "Rule 8",
+        "Rule 9",
+        "Rule 10",
+        "Rule 11",
+        "Rule 12",
+        "Rule 13"
+      ]
+    }
+  }
+}

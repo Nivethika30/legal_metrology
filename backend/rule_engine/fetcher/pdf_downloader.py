@@ -1,4 +1,5 @@
 import os
+import re
 import hashlib
 import requests
 
@@ -13,6 +14,12 @@ class PDFDownloader:
             self.download_folder,
             exist_ok=True
         )
+
+    def sanitize_filename(self, filename):
+
+        filename = re.sub(r'[<>:"/\\|?*]', "_", filename)
+
+        return filename
 
     def file_hash(self, filepath):
 
@@ -35,12 +42,13 @@ class PDFDownloader:
 
         filename = pdf["url"].split("/")[-1]
 
+        filename = self.sanitize_filename(filename)
+
         filepath = os.path.join(
             self.download_folder,
             filename
         )
 
-        # Already downloaded
         if os.path.exists(filepath):
 
             print(f"Already Exists : {filename}")
@@ -55,8 +63,7 @@ class PDFDownloader:
                 verify=False,
                 stream=True,
                 headers={
-                    "User-Agent":
-                    "Mozilla/5.0"
+                    "User-Agent": "Mozilla/5.0"
                 }
             )
 
@@ -67,7 +74,6 @@ class PDFDownloader:
                 for chunk in response.iter_content(8192):
 
                     if chunk:
-
                         f.write(chunk)
 
             print(f"Downloaded : {filename}")

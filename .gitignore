@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+venv/
+backend/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+backend/rule_engine/logs/
+
+# Generated Rule Files
+backend/rules/downloads/
+backend/rules/parsed/
+
+# Operating System
+.DS_Store
+Thumbs.db

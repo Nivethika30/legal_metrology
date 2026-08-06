@@ -1,11 +1,12 @@
-from rule_engine.rule_fetcher import RuleFetcher
+from rule_engine.fetcher.rule_fetcher import RuleFetcher
+
 
 fetcher = RuleFetcher()
 
-files = fetcher.execute()
+documents = fetcher.fetch()
 
 print("\nDownloaded Files\n")
 
-for file in files:
+for document in documents:
 
-    print(file)
+    print(document)

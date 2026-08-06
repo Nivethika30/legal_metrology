@@ -1,0 +1,6 @@
+.about-page { min-height: 100vh; display: flex; flex-direction: column; background: #f5f7fb; }
+.about-content { width: min(100% - 40px, 800px); flex: 1; margin: 0 auto; padding: 76px 0; text-align: center; }
+.about-content h1 { margin: 12px 0 18px; color: #172554; font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.12; }
+.about-content > p { max-width: 690px; margin: 0 auto; color: #64748b; line-height: 1.7; }
+.about-card { margin-top: 40px; padding: 30px; background: #fff; border: 1px solid #dbe4f0; border-radius: 16px; text-align: left; box-shadow: 0 12px 28px rgba(30, 58, 138, .08); }
+.about-card h2 { margin-top: 0; color: #172554; }.about-card li { margin: 14px 0; color: #475569; }

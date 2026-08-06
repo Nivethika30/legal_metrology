@@ -29,7 +29,7 @@ class WebsiteCrawler:
                 source["url"],
                 headers=self.headers,
                 timeout=30,
-                verify=False      # <-- Fix SSL Error
+                verify=False
             )
 
             response.raise_for_status()
@@ -37,13 +37,9 @@ class WebsiteCrawler:
         except Exception as e:
 
             print("Failed :", e)
-
             return []
 
-        soup = BeautifulSoup(
-            response.text,
-            "lxml"
-        )
+        soup = BeautifulSoup(response.text, "lxml")
 
         pdf_links = []
 
@@ -51,16 +47,21 @@ class WebsiteCrawler:
 
             href = tag["href"]
 
-            full_url = urljoin(
-                source["url"],
-                href
-            )
+            full_url = urljoin(source["url"], href)
 
-            if full_url.lower().endswith(".pdf"):
+            if not full_url.lower().endswith(".pdf"):
+                continue
 
-                pdf_links.append({
-                    "title": tag.get_text(strip=True),
-                    "url": full_url
-                })
+            title = tag.get_text(" ", strip=True)
+
+            pdf_links.append({
+
+                "source": source["name"],
+                "title": title,
+                "url": full_url
+
+            })
+
+        print(f"Found {len(pdf_links)} PDF(s)")
 
         return pdf_links

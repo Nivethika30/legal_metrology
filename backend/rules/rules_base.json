@@ -1,0 +1,323 @@
+{
+  "document": {
+    "title": "Legal Metrology (Packaged Commodities) Rules, 2011",
+    "act": "Legal Metrology Act, 2009",
+    "effective_date": "2011-04-01",
+    "latest_amendments": [
+      "2012",
+      "2013",
+      "2015",
+      "2017",
+      "2022"
+    ]
+  },
+
+  "chapters": [
+    {
+      "chapter_no": "I",
+      "title": "Preliminary",
+
+      "rules": [
+        {
+          "rule_no": 1,
+          "title": "Short title and commencement",
+          "summary": "...",
+          "requirements": [],
+          "exceptions": []
+        },
+
+        {
+          "rule_no": 2,
+          "title": "Definitions",
+          "summary": "...",
+          "definitions": [
+            "Manufacturer",
+            "Packer",
+            "Importer",
+            "Dealer",
+            "Retail Package",
+            "Wholesale Package",
+            "Principal Display Panel",
+            "Net Quantity",
+            "Retail Sale Price"
+          ]
+        }
+      ]
+    },
+
+    {
+      "chapter_no": "II",
+      "title": "Provisions Applicable to Packages Intended for Retail Sale",
+
+      "rules": [
+        {
+          "rule_no": 3,
+          "title": "Applicability",
+          "purpose": "...",
+          "applies_to": [
+            "Retail packages"
+          ],
+          "exceptions": [
+            {
+              "condition": "Package quantity exceeds 25 kg or 25 litre",
+              "exceptions": [
+                "Cement bags up to 50 kg",
+                "Fertilizer bags up to 50 kg"
+              ]
+            },
+            {
+              "condition": "Industrial consumers"
+            },
+            {
+              "condition": "Institutional consumers"
+            }
+          ]
+        },
+
+        {
+          "rule_no": 4,
+          "title": "Pre-packing Requirements",
+          "requirements": [
+            {
+              "type": "mandatory",
+              "description": "Package shall carry all mandatory declarations before sale."
+            }
+          ]
+        },
+
+        {
+          "rule_no": 5,
+          "title": "Standard Pack Sizes",
+          "requirements": [
+            {
+              "field": "standard_pack_size",
+              "required": true
+            }
+          ]
+        },
+
+        {
+          "rule_no": 6,
+          "title": "Mandatory Declarations",
+          "mandatory_fields": [
+            {
+              "field": "manufacturer_name_address",
+              "required": true
+            },
+            {
+              "field": "packer_name_address",
+              "required": "if manufacturer is not packer"
+            },
+            {
+              "field": "importer_name_address",
+              "required": "Imported Products"
+            },
+            {
+              "field": "country_of_origin",
+              "required": "Imported Products"
+            },
+            {
+              "field": "commodity_name",
+              "required": true
+            },
+            {
+              "field": "net_quantity",
+              "required": true
+            },
+            {
+              "field": "month_year_of_manufacture_or_prepacking_or_import",
+              "required": true
+            },
+            {
+              "field": "maximum_retail_price",
+              "required": true
+            },
+            {
+              "field": "consumer_care_name",
+              "required": true
+            },
+            {
+              "field": "consumer_care_address",
+              "required": true
+            },
+            {
+              "field": "consumer_care_phone",
+              "required": true
+            },
+            {
+              "field": "consumer_care_email",
+              "required": "If available"
+            }
+          ],
+
+          "special_conditions": [
+            {
+              "category": "Food",
+              "note": "Follow FSSAI Rules."
+            },
+            {
+              "category": "Cosmetics",
+              "note": "Follow Drugs and Cosmetics Rules."
+            },
+            {
+              "category": "Imported Products",
+              "note": "Country of origin declaration is mandatory."
+            }
+          ],
+
+          "restrictions": [
+            {
+              "rule": "Declarations shall not be altered using stickers.",
+              "exception": "Reduced MRP sticker may be affixed without hiding the original MRP."
+            }
+          ]
+        },
+
+        {
+          "rule_no": 7,
+          "title": "Principal Display Panel"
+        },
+
+        {
+          "rule_no": 8,
+          "title": "Declaration Placement"
+        },
+
+        {
+          "rule_no": 9,
+          "title": "Manner of Declaration"
+        },
+
+        {
+          "rule_no": 10,
+          "title": "Manufacturer Address"
+        },
+
+        {
+          "rule_no": 11,
+          "title": "Declaration of Quantity"
+        },
+
+        {
+          "rule_no": 12,
+          "title": "Manner of Quantity Declaration"
+        },
+
+        {
+          "rule_no": 13,
+          "title": "Units"
+        },
+
+        {
+          "rule_no": 14,
+          "title": "Dimensions Declaration"
+        },
+
+        {
+          "rule_no": 15,
+          "title": "Dimensions and Weight"
+        },
+
+        {
+          "rule_no": 16,
+          "title": "Usable Sheets Declaration"
+        },
+
+        {
+          "rule_no": 17,
+          "title": "Container Type Commodities"
+        },
+
+        {
+          "rule_no": 18,
+          "title": "Wholesale and Retail Dealers"
+        },
+
+        {
+          "rule_no": 19,
+          "title": "Inspection at Manufacturer Premises"
+        },
+
+        {
+          "rule_no": 20,
+          "title": "Action after Inspection"
+        },
+
+        {
+          "rule_no": 21,
+          "title": "Inspection at Retail Premises"
+        },
+
+        {
+          "rule_no": 22,
+          "title": "Maximum Permissible Error"
+        },
+
+        {
+          "rule_no": 23,
+          "title": "Deceptive Packages"
+        },
+
+        {
+          "rule_no": 24,
+          "title": "Wholesale Package Declarations"
+        },
+
+        {
+          "rule_no": 25,
+          "title": "Transportation Packages"
+        },
+
+        {
+          "rule_no": 26,
+          "title": "Export Packages"
+        },
+
+        {
+          "rule_no": 27,
+          "title": "Advertisement"
+        },
+
+        {
+          "rule_no": 28,
+          "title": "Price Revision"
+        },
+
+        {
+          "rule_no": 29,
+          "title": "Registration"
+        },
+
+        {
+          "rule_no": 30,
+          "title": "Miscellaneous"
+        },
+
+        {
+          "rule_no": 31,
+          "title": "Penalty"
+        },
+
+        {
+          "rule_no": 32,
+          "title": "Power to Relax"
+        },
+
+        {
+          "rule_no": 33,
+          "title": "Repeal and Savings"
+        }
+      ]
+    }
+  ],
+
+  "schedules": {
+    "first_schedule": "Maximum Permissible Error",
+    "second_schedule": "Standard Package Sizes",
+    "third_schedule": "Commodities using 'When Packed'",
+    "fourth_schedule": "Special Quantity Declaration",
+    "fifth_schedule": "Sampling Procedure",
+    "sixth_schedule": "Testing Method",
+    "seventh_schedule": "Inspection Forms"
+  }
+}

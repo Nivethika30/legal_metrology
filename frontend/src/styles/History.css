@@ -1,0 +1,5 @@
+.history-list {
+  max-height: 286px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
